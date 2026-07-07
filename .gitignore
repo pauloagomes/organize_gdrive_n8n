@@ -1,0 +1,40 @@
+# Ambiente
+.env
+.env.*
+*.key
+*.pem
+
+# Git
+.git/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Sistemas
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Docker
+docker-compose.override.yml
+
+# Backups
+*.tar
+*.tar.gz
+*.zip
+
+# Banco de dados
+*.sql
+*.sqlite
